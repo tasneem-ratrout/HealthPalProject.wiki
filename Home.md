@@ -150,6 +150,8 @@ The following technologies and libraries are used in the HealthPal backend:
 
 # 📊 UML Diagram
 
+![uml_page-0002](https://github.com/user-attachments/assets/bba21ca7-2304-4a6f-b1bd-b137b752272d)
+
 # 📝 API Documentation
 
 You can access the full API documentation for HealthPal through our Postman public collection:
