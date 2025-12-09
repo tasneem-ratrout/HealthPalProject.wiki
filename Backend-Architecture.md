@@ -1,3 +1,4 @@
+# Backend Architecture
 Our backend system follows a layered architecture inspired by the principles of MVC.
 This structure separates responsibilities into clear layers, making the system easier to maintain, scale, and test.
 
