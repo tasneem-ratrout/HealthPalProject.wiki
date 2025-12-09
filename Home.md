@@ -121,6 +121,24 @@ The platform can grow to include:
 Node.js ensures the backend remains fast and scalable.
 
 
+# 👥 Roles
+
+🧑‍⚕️ **Doctor**  
+Manages medical profiles, reviews cases, handles appointments, and provides diagnoses for patients.
+
+👤 **Patient**  
+Creates an account, books appointments, requests medical assistance, and views personal medical history.
+
+🏥 **NGO**  
+Manages medical missions, distributes medical aid, oversees patient cases, and coordinates with doctors.
+
+💰 **Donor**  
+Provides financial or medical donations, views campaigns, and monitors donation impact and receipts.
+
+🛠️ **Admin**  
+Has full system control, manages users, cases, appointments, donations, alerts, and overall platform operations.
+
+
 
 # System Requirements
 
