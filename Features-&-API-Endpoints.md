@@ -160,11 +160,78 @@ Inventory
 * 🔴 DELETE /api/v1/admin/feedback/:id – Delete feedback
 
 ## 📚 Guides
+
+* 🔵 POST /api/v1/guides – Add new health or medical guide
+* 🟢 GET /api/v1/guides – Retrieve all guides
+* 🟢 GET /api/v1/guides/:id – Retrieve guide by ID
+* 🟠 PUT /api/v1/guides/:id – Update guide
+* 🔴 DELETE /api/v1/guides/:id – Delete guide
 ## 🤝 NGO & Missions
+
+* 🔵 POST /api/v1/ngo/missions – Add new mission by NGO
+* 🟠 PUT /api/v1/ngo/missions/:id – Update mission by NGO
+* 🔵 POST /api/v1/ngo/medical-aid – Add medical aid item by NGO
+* 🟣 PATCH /api/v1/ngo/medical-aid/:id – Update medical aid by NGO
+* 🔵 POST /api/v1/ngo/inventory – Add inventory item by NGO
+* 🟣 PATCH /api/v1/ngo/inventory/:id – Update inventory by NGO
+
 ## 🚨 Alerts
+
+* 🔵 POST /api/v1/alerts – Add new public health alert
+* 🟢 GET /api/v1/alerts – Retrieve all alerts
+* 🟢 GET /api/v1/alerts/:id – Retrieve alert details by ID
+* 🔴 DELETE /api/v1/alerts/:id – Delete alert
+
 ## 🧠 Workshops & Education Sessions
+
+Workshops
+
+* 🔵 POST /api/v1/workshops – Create new workshop
+* 🟢 GET /api/v1/workshops – Show all workshops
+* 🟢 GET /api/v1/workshops/:id – Show workshop details
+* 🔴 DELETE /api/v1/workshops/:id – Delete workshop
+
+Registration
+
+* 🔵 POST /api/v1/workshops/register – Register for a workshop
+
+Sessions
+
+* 🟢 GET /api/v1/sessions/therapists – Show available therapists
+* 🔵 POST /api/v1/sessions – Take or schedule a counseling session
+* 🟢 GET /api/v1/sessions/my – Show user’s session histor
+
 ## 💬 Chatting & Support Groups
-## 🗣️ Feedback
-## 🔔 Notifications
+Groups
+
+* 🔵 POST /api/v1/groups – Create a new group
+* 🟢 GET /api/v1/groups – Show all groups
+* 🔵 POST /api/v1/groups/join – Join group
+* 🔵 POST /api/v1/groups/send-message – Send message
+* 🟢 GET /api/v1/groups/messages – View all messages
+* 🔴 DELETE /api/v1/groups/messages/:id – Delete message
+* 🟢 GET /api/v1/groups/members – Show group members
+
+Chatting
+
+* 🔵 POST /api/v1/chat/start – Start new chat
+* 🟢 GET /api/v1/chat/messages – Get messages
+* 🔵 POST /api/v1/chat/close – Close chat
+* 🟢 GET /api/v1/chat/open-room – Check which chat is open
+* 🔵 POST /api/v1/chat/send – Send message
+* 🔵 POST /api/v1/chat/send-doctor – Doctor sends message
+
+## 💊 Drug Information
+
+* 🟢 GET /api/v1/drugs/search?query= – Search for a drug by name or ingredient
+
+## 🏋️ Exercises
+
+* 🟢 GET /api/v1/exercises – Get all exercises
+* 🟢 GET /api/v1/exercises/search?keyword= – Search exercises by keyword
+
+## 📅 Appointment Overview
+
+* 🟢 GET /api/v1/appointments – Retrieve all appointments
 
 
