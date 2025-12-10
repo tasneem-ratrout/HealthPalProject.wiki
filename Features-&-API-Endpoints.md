@@ -3,7 +3,7 @@
 ## 🏥 Patient Case Management
 ## 💊 Medical Aid & Inventory Management
 ## 🤝 Partnerships with NGOs & Medical Missions
-##💰 Donations & Transparency
+## 💰Donations & Transparency
 ## 📊 Reports
 ## 🗣️ Feedback System
 ## 🔔 Notifications
