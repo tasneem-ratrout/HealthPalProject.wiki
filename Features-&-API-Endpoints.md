@@ -1,75 +1,75 @@
 # Features & API Endpoints
-## 🔐 Authentication
+##  Authentication
 * 🔵 POST /api/v1/auth/register – Register a new user
 * 🔵 POST /api/v1/auth/login – Log in and receive JWT
 * 🟢 GET /api/v1/auth/me – Get authenticated user info
 
-## 🩺 Remote Medical Consultations
+## Remote Medical Consultations
 
-👨‍⚕️ Doctors & Specialties
+Doctors & Specialties
 
 
 * 🟢 GET /api/v1/doctors/specialties – Get all available medical specialties
 * 🟢 GET /api/v1/doctors/by-specialty/:specialty – Get doctors filtered by specialty
 
-📅 Appointment Management
+Appointment Management
 
 * 🔵 POST /api/v1/appointments – Create a new appointment between patient and doctor
 * 🟢 GET /api/v1/appointments – Retrieve appointment details for the logged-in user or doctor
 * 🟠 PUT /api/v1/appointments/:id/status – Update appointment statue
 
-💬 Messaging
+Messaging
 
 * 🔵 POST /api/v1/messages – Send a message in an active consultation session
 * 🟢 GET /api/v1/messages – Retrieve all messages between patient and doctor
 
-## 💗 Medical Sponsorship
+## Medical Sponsorship
 
-🧾 Patient Case Management
+ Patient Case Management
 
 * 🔵 POST /api/v1/patient-cases – Create a new patient case for sponsorship
 * 🟢 GET /api/v1/patient-cases – Retrieve all registered patient case
 
-💰 Donations & Receipts
+ Donations & Receipts
 
 * 🔵 POST /api/v1/donations/:caseId – Donate to a specific medical case
 * 🟢 GET /api/v1/donations/my – Retrieve logged-in donor’s donations
 * 🔵 POST /api/v1/receipts – Add receipt for a completed donation
 * 🟢 GET /api/v1/receipts/case/:caseId – View receipts associated with a case
 
-👤 Patient Information & Feedback
+ Patient Information & Feedback
 
 * 🟢 GET /api/v1/patients/:id/profile – View detailed patient profile
 * 🟢 GET /api/v1/patients/:id/feedback – View feedback for a specific patient
 * 🔵 POST /api/v1/feedback – Add feedback about a treatment or sponsorship
 
-🩺 Medical History
+ Medical History
 
 * 🔵 POST /api/v1/medical-history – Add patient’s medical history record
 * 🟢 GET /api/v1/medical-history/:patientId – Retrieve full medical history of a patient
 * 🟣 PATCH /api/v1/patient-consent/:id – Update or revoke patient’s medical consent
 
-📊 Transparency & Reporting
+ Transparency & Reporting
 
 * 🟢 GET /api/v1/sponsorship/transparency-dashboard – View transparency dashboard showing donations, receipts, and treatment updates
 
-## 💊 Medication & Equipment Coordination
+##  Medication & Equipment Coordination
 
-🧩 Inventory & Items
+ Inventory & Items
 
 * 🔵 POST /api/v1/medical-aid/add-item – Add new medical item or equipment to the system
 * 🟢 GET /api/v1/medical-aid/items – Display all available medical items in inventory
 
-🏥 Medical Aid Requests
+ Medical Aid Requests
 
 * 🔵 POST /api/v1/medical-aid/request – Submit a new request for medical aid or supplies
 * 🟠 PUT /api/v1/medical-aid/:id/status – Update the status of a medical aid request (e.g., pending, approved, rejected)
 * 🟠 PUT /api/v1/medical-aid/:id/delivery – Update the delivery status (e.g., pending, in_delivery, delivered)
 * 🟢 GET /api/v1/medical-aid/my-items – Retrieve all medical aid requests created by the logged-in NGO or user
 
-## 🏢 Admin Panel
+## Admin Panel
 
-👥 User Management
+ User Management
 
 * 🔵 POST /api/v1/admin/users – Create a new user
 * 🔴 DELETE /api/v1/admin/users/:id – Delete user by ID
@@ -79,12 +79,12 @@
 * 🟣 PATCH /api/v1/admin/users/reset-password – Reset user password
 * 🟢 GET /api/v1/admin/users/search?query= – Search users by name, email, or role
 
-🏥 NGO Management
+ NGO Management
 
 * 🟢 GET /api/v1/admin/ngos – Display all registered NGOs
 * 🔵 POST /api/v1/admin/ngos/details – Add or update NGO details
 
-🩺 Medical Missions Management
+ Medical Missions Management
 
 * 🔵 POST /api/v1/admin/missions – Add new medical mission
 * 🟠 PUT /api/v1/admin/missions/:id – Update mission details
@@ -93,13 +93,13 @@
 * 🟢 GET /api/v1/admin/missions/search?keyword= – Search missions
 * 🟣 PATCH /api/v1/admin/missions/:id/status – Change mission status
 
-🔔 Notification Management
+ Notification Management
 
 * 🔵 POST /api/v1/admin/notifications – Create a new notification
 * 🟢 GET /api/v1/admin/notifications – Retrieve all system notifications
 * 🔴 DELETE /api/v1/admin/notifications/:id – Delete a notification
 
-📰 Content Management
+ Content Management
 
 * 🔵 POST /api/v1/admin/posts – Add new health guide or content post
 * 🟠 PUT /api/v1/admin/posts/:id – Update existing post
@@ -107,20 +107,20 @@
 * 🟢 GET /api/v1/admin/posts – Retrieve all posts
 * 🟢 GET /api/v1/admin/posts/search?keyword= – Search content posts
 
-🩹 Patient Case Management
+ Patient Case Management
 
 * 🟢 GET /api/v1/admin/cases – Retrieve all patient cases
 * 🟠 PUT /api/v1/admin/cases/:id – Update patient case details or status
 * 🔴 DELETE /api/v1/admin/cases/:id – Delete patient case
 
-💸 Donation Management
+ Donation Management
 
 * 🟢 GET /api/v1/admin/donations – Retrieve all donations
 * 🔵 POST /api/v1/admin/donations – Add a new donation record
 * 🔴 DELETE /api/v1/admin/donations/:id – Delete a donation
 * 🟢 GET /api/v1/admin/donations/case/:caseId – View donations by case
 
-📊 Reporting & Transparency
+ Reporting & Transparency
 
 Reports
 
@@ -137,7 +137,7 @@ Transparency
 * 🟢 GET /api/v1/admin/transparency/fairness-report – Fairness and allocation report
 * 🟢 GET /api/v1/admin/transparency/ngos – NGO transparency data
 
-🏥 Medical Aid & Inventory Management
+ Medical Aid & Inventory Management
 
 Medical Aid
 
@@ -154,19 +154,19 @@ Inventory
 * 🔴 DELETE /api/v1/admin/inventory/:id – Delete inventory item
 * 🟢 GET /api/v1/admin/inventory/usage-report – Get inventory usage report
 
-💬 Feedback Management
+ Feedback Management
 
 * 🟢 GET /api/v1/admin/feedback – Retrieve all feedback submitted by users or patients
 * 🔴 DELETE /api/v1/admin/feedback/:id – Delete feedback
 
-## 📚 Guides
+##  Guides
 
 * 🔵 POST /api/v1/guides – Add new health or medical guide
 * 🟢 GET /api/v1/guides – Retrieve all guides
 * 🟢 GET /api/v1/guides/:id – Retrieve guide by ID
 * 🟠 PUT /api/v1/guides/:id – Update guide
 * 🔴 DELETE /api/v1/guides/:id – Delete guide
-## 🤝 NGO & Missions
+##  NGO & Missions
 
 * 🔵 POST /api/v1/ngo/missions – Add new mission by NGO
 * 🟠 PUT /api/v1/ngo/missions/:id – Update mission by NGO
@@ -175,14 +175,14 @@ Inventory
 * 🔵 POST /api/v1/ngo/inventory – Add inventory item by NGO
 * 🟣 PATCH /api/v1/ngo/inventory/:id – Update inventory by NGO
 
-## 🚨 Alerts
+##  Alerts
 
 * 🔵 POST /api/v1/alerts – Add new public health alert
 * 🟢 GET /api/v1/alerts – Retrieve all alerts
 * 🟢 GET /api/v1/alerts/:id – Retrieve alert details by ID
 * 🔴 DELETE /api/v1/alerts/:id – Delete alert
 
-## 🧠 Workshops & Education Sessions
+##  Workshops & Education Sessions
 
 Workshops
 
@@ -201,7 +201,7 @@ Sessions
 * 🔵 POST /api/v1/sessions – Take or schedule a counseling session
 * 🟢 GET /api/v1/sessions/my – Show user’s session histor
 
-## 💬 Chatting & Support Groups
+##  Chatting & Support Groups
 Groups
 
 * 🔵 POST /api/v1/groups – Create a new group
@@ -221,16 +221,16 @@ Chatting
 * 🔵 POST /api/v1/chat/send – Send message
 * 🔵 POST /api/v1/chat/send-doctor – Doctor sends message
 
-## 💊 Drug Information
+##  Drug Information
 
 * 🟢 GET /api/v1/drugs/search?query= – Search for a drug by name or ingredient
 
-## 🏋️ Exercises
+##  Exercises
 
 * 🟢 GET /api/v1/exercises – Get all exercises
 * 🟢 GET /api/v1/exercises/search?keyword= – Search exercises by keyword
 
-## 📅 Appointment Overview
+##  Appointment Overview
 
 * 🟢 GET /api/v1/appointments – Retrieve all appointments
 
