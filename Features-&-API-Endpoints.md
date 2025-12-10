@@ -1,12 +1,15 @@
 # Features & API Endpoints
-## 👤 User Authentication & Management
-## 🏥 Patient Case Management
-## 💊 Medical Aid & Inventory Management
-## 🤝 Partnerships with NGOs & Medical Missions
-## 💰Donations & Transparency
-## 📊 Reports
-## 🗣️ Feedback System
+## 🔐 Authentication
+## 🩺 Remote Medical Consultations
+## 💗 Medical Sponsorship
+## 💊 Medication & Equipment Coordination
+## 🏢 Admin Panel
+## 📚 Guides
+## 🤝 NGO & Missions
+## 🚨 Alerts
+## 🧠 Workshops & Education Sessions
+## 💬 Chatting & Support Groups
+## 🗣️ Feedback
 ## 🔔 Notifications
-## 📚 Health Guides
 
 
