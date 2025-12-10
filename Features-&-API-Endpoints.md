@@ -3,21 +3,26 @@
 * 🔵 POST /api/v1/auth/register – Register a new user
 * 🔵 POST /api/v1/auth/login – Log in and receive JWT
 * 🟢 GET /api/v1/auth/me – Get authenticated user info
+
 ## 🩺 Remote Medical Consultations
+
 👨‍⚕️ Doctors & Specialties
 
 
 * 🟢 GET /api/v1/doctors/specialties – Get all available medical specialties
 * 🟢 GET /api/v1/doctors/by-specialty/:specialty – Get doctors filtered by specialty
+
 📅 Appointment Management
 
 * 🔵 POST /api/v1/appointments – Create a new appointment between patient and doctor
 * 🟢 GET /api/v1/appointments – Retrieve appointment details for the logged-in user or doctor
 * 🟠 PUT /api/v1/appointments/:id/status – Update appointment statue
+
 💬 Messaging
 
 * 🔵 POST /api/v1/messages – Send a message in an active consultation session
 * 🟢 GET /api/v1/messages – Retrieve all messages between patient and doctor
+
 ## 💗 Medical Sponsorship
 
 🧾 Patient Case Management
@@ -73,63 +78,87 @@
 * 🟢 GET /api/v1/admin/users – Retrieve all users
 * 🟣 PATCH /api/v1/admin/users/reset-password – Reset user password
 * 🟢 GET /api/v1/admin/users/search?query= – Search users by name, email, or role
+
 🏥 NGO Management
+
 * 🟢 GET /api/v1/admin/ngos – Display all registered NGOs
 * 🔵 POST /api/v1/admin/ngos/details – Add or update NGO details
+
 🩺 Medical Missions Management
+
 * 🔵 POST /api/v1/admin/missions – Add new medical mission
 * 🟠 PUT /api/v1/admin/missions/:id – Update mission details
 * 🔴 DELETE /api/v1/admin/missions/:id – Delete a mission
 * 🟢 GET /api/v1/admin/missions – Display all missions
 * 🟢 GET /api/v1/admin/missions/search?keyword= – Search missions
 * 🟣 PATCH /api/v1/admin/missions/:id/status – Change mission status
+
 🔔 Notification Management
+
 * 🔵 POST /api/v1/admin/notifications – Create a new notification
 * 🟢 GET /api/v1/admin/notifications – Retrieve all system notifications
 * 🔴 DELETE /api/v1/admin/notifications/:id – Delete a notification
+
 📰 Content Management
+
 * 🔵 POST /api/v1/admin/posts – Add new health guide or content post
 * 🟠 PUT /api/v1/admin/posts/:id – Update existing post
 * 🔴 DELETE /api/v1/admin/posts/:id – Delete a post
 * 🟢 GET /api/v1/admin/posts – Retrieve all posts
 * 🟢 GET /api/v1/admin/posts/search?keyword= – Search content posts
+
 🩹 Patient Case Management
+
 * 🟢 GET /api/v1/admin/cases – Retrieve all patient cases
 * 🟠 PUT /api/v1/admin/cases/:id – Update patient case details or status
 * 🔴 DELETE /api/v1/admin/cases/:id – Delete patient case
+
 💸 Donation Management
+
 * 🟢 GET /api/v1/admin/donations – Retrieve all donations
 * 🔵 POST /api/v1/admin/donations – Add a new donation record
 * 🔴 DELETE /api/v1/admin/donations/:id – Delete a donation
 * 🟢 GET /api/v1/admin/donations/case/:caseId – View donations by case
+
 📊 Reporting & Transparency
+
 Reports
+
 * 🟢 GET /api/v1/admin/reports/donations-summary – Donation summary report
 * 🟢 GET /api/v1/admin/reports/patient-cases – Patient case statistics
 * 🟢 GET /api/v1/admin/reports/ngos-activity – NGO activity report
 * 🟢 GET /api/v1/admin/reports/missions – Medical mission report
 * 🟢 GET /api/v1/admin/reports/users – System user report
+
 Transparency
+
 * 🟢 GET /api/v1/admin/transparency/financial-overview – Financial transparency overview
 * 🟢 GET /api/v1/admin/transparency/donation-tracking – Track donation transparency
 * 🟢 GET /api/v1/admin/transparency/fairness-report – Fairness and allocation report
 * 🟢 GET /api/v1/admin/transparency/ngos – NGO transparency data
 
 🏥 Medical Aid & Inventory Management
+
 Medical Aid
+
 * 🔵 POST /api/v1/admin/medical-aid – Add medical aid item
 * 🟢 GET /api/v1/admin/medical-aid – Retrieve all medical aids
 * 🟣 PATCH /api/v1/admin/medical-aid/:id – Update medical aid details
 * 🔴 DELETE /api/v1/admin/medical-aid/:id – Delete medical aid
+
 Inventory
+
 * 🔵 POST /api/v1/admin/inventory – Add inventory item
 * 🟣 PATCH /api/v1/admin/inventory/:id – Update inventory item
 * 🟢 GET /api/v1/admin/inventory – Retrieve all inventory items
 * 🔴 DELETE /api/v1/admin/inventory/:id – Delete inventory item
 * 🟢 GET /api/v1/admin/inventory/usage-report – Get inventory usage report
+
 💬 Feedback Management
+
 * 🟢 GET /api/v1/admin/feedback – Retrieve all feedback submitted by users or patients
 * 🔴 DELETE /api/v1/admin/feedback/:id – Delete feedback
+
 ## 📚 Guides
 ## 🤝 NGO & Missions
 ## 🚨 Alerts
