@@ -44,6 +44,15 @@
 * 🟢 GET /api/v1/sponsorship/transparency-dashboard – View transparency dashboard showing donations, receipts, and treatment updates
 
 ## 💊 Medication & Equipment Coordination
+🧩 Inventory & Items
+* 🔵 POST /api/v1/medical-aid/add-item – Add new medical item or equipment to the system
+* 🟢 GET /api/v1/medical-aid/items – Display all available medical items in inventory
+
+🏥 Medical Aid Requests
+* 🔵 POST /api/v1/medical-aid/request – Submit a new request for medical aid or supplies
+* 🟠 PUT /api/v1/medical-aid/:id/status – Update the status of a medical aid request (e.g., pending, approved, rejected)
+* 🟠 PUT /api/v1/medical-aid/:id/delivery – Update the delivery status (e.g., pending, in_delivery, delivered)
+* 🟢 GET /api/v1/medical-aid/my-items – Retrieve all medical aid requests created by the logged-in NGO or user
 ## 🏢 Admin Panel
 ## 📚 Guides
 ## 🤝 NGO & Missions
