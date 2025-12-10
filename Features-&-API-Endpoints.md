@@ -19,24 +19,30 @@
 * 🟢 GET /api/v1/messages – Retrieve all messages between patient and doctor
 
 ## 💗 Medical Sponsorship
+
 🧾 Patient Case Management
 * 🔵 POST /api/v1/patient-cases – Create a new patient case for sponsorship
 * 🟢 GET /api/v1/patient-cases – Retrieve all registered patient cases
+
 💰 Donations & Receipts
 * 🔵 POST /api/v1/donations/:caseId – Donate to a specific medical case
 * 🟢 GET /api/v1/donations/my – Retrieve logged-in donor’s donations
 * 🔵 POST /api/v1/receipts – Add receipt for a completed donation
 * 🟢 GET /api/v1/receipts/case/:caseId – View receipts associated with a case
+
 👤 Patient Information & Feedback
 * 🟢 GET /api/v1/patients/:id/profile – View detailed patient profile
 * 🟢 GET /api/v1/patients/:id/feedback – View feedback for a specific patient
 * 🔵 POST /api/v1/feedback – Add feedback about a treatment or sponsorship
+
 🩺 Medical History
 * 🔵 POST /api/v1/medical-history – Add patient’s medical history record
 * 🟢 GET /api/v1/medical-history/:patientId – Retrieve full medical history of a patient
 * 🟣 PATCH /api/v1/patient-consent/:id – Update or revoke patient’s medical consent
+
 📊 Transparency & Reporting
 * 🟢 GET /api/v1/sponsorship/transparency-dashboard – View transparency dashboard showing donations, receipts, and treatment updates
+
 ## 💊 Medication & Equipment Coordination
 ## 🏢 Admin Panel
 ## 📚 Guides
