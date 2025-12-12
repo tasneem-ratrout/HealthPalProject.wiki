@@ -234,4 +234,24 @@ Chatting
 
 * 🟢 GET /api/v1/appointments – Retrieve all appointments
 
+## 🚨 Emergency SOS
 
+* 🔵 POST /api/v1/sos/trigger – Patient sends an SOS emergency alert
+
+* 🟢 GET /api/v1/sos/:id/doctor – Doctor accepts or responds to the SOS request
+
+## 🧾 Logs & Monitoring
+
+* 🟢 GET /api/v1/wellness/daily-log – Retrieve daily log 
+
+* 🟢 GET /api/v1/wellness/daily-log/severe – Retrieve daily log where the doctor was notified 
+
+* 🟢 GET /api/v1/wellness/daily-log/day1 – Retrieve system log for Day 1
+
+* 🟢 GET /api/v1/wellness/daily-log/day2 – Retrieve system log for Day 2
+
+* 🟢 GET /api/v1/wellness/daily-log/day3 – Retrieve system log for Day 3
+
+* 🟢 GET /api/v1/wellness/daily-log/day4 – Retrieve system log for Day 4
+
+* 🟢 GET /api/v1/logs/summary/:id – Retrieve a summary of logs from the past 4 days
