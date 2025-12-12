@@ -234,13 +234,13 @@ Chatting
 
 * 🟢 GET /api/v1/appointments – Retrieve all appointments
 
-## 🚨 Emergency SOS
+##  Emergency SOS
 
 * 🔵 POST /api/v1/sos/trigger – Patient sends an SOS emergency alert
 
 * 🟢 GET /api/v1/sos/:id/doctor – Doctor accepts or responds to the SOS request
 
-## 🧾 Logs & Monitoring
+##  Logs & Monitoring
 
 * 🟢 GET /api/v1/wellness/daily-log – Retrieve daily log 
 
